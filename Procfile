@@ -1,1 +1,1 @@
-web: gunicore.core.wsgi
+web: gunicore core.wsgi
